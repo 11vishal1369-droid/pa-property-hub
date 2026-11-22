@@ -46,3 +46,6 @@ Build the PA Super Admin Panel described in /app/memory/product/requirements.md 
 - Contact Us: added support@propertysavailable.com.
 - Banners: APK intro video upload/replace/restore -> Firebase Storage propomanage/app_intro_video/, URL in Firestore app_config/intro_video (+ history subcollection).
 - CORS_ORIGINS read from env (required).
+
+## Round 13 (Sep 2026)
+- Added public /delete-account chooser page with "Delete Owner Account" (-> /delete-owner-account) and "Delete Tenant Account" (-> /delete-tenant-account) buttons, styled like existing public pages.
