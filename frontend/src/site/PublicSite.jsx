@@ -9,7 +9,7 @@ import DeleteAccountPage from "./DeleteAccountPage";
 import DeleteAccountChooser from "./DeleteAccountChooser";
 import WebContent from "./editor/WebContent";
 
-const TITLES = { "/": "Propertys Available", "/terms-conditions": "Terms & Conditions", "/privacy-policy": "Privacy Policy",
+const TITLES = { "/": "Property's Available, Find Rental Properties in India", "/terms-conditions": "Terms & Conditions", "/privacy-policy": "Privacy Policy",
   "/refund-policy": "Refund & Cancellation Policy", "/contact-us": "Contact Us", "/delete-account": "Delete Account", "/delete-tenant-account": "Delete Tenant Account", "/delete-owner-account": "Delete Owner Account" };
 
 function Titled({ path, children }) {
